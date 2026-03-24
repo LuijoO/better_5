@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Si tenías estilos personalizados en tu código original, puedes pegarlos aquí abajo */
+input { 
+  font-size: 16px !important; 
+}
+body { 
+  -webkit-tap-highlight-color: transparent;
+}
